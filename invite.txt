@@ -1,0 +1,4 @@
+this a open source short range data transfer (based upon Mobile Ad Hoc Network -MANET) Framework. the code in this project will be made 
+open to everyone in the world for free and suitable for every type of device as well as all operating systems. i invite every passionate
+programmer interested in developing no internet data transfer applications possible. every contribution matters and will be respected. 
+there are no rules for this community project, every idea will be valued. 
